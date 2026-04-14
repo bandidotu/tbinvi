@@ -1,0 +1,327 @@
+:root {
+    --principal: #31b700c4;   /* Verde Vibrante */
+    --oscuro: #5a6b35;        /* Verde Oliva */
+    --cemento: #8fa08e;       /* Verde Cemento */
+    --blanco: #ffffff;
+    --fondo: #f4f7eb;         /* Hueso claro */
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--fondo);
+    overflow-x: hidden;
+}
+
+/* --- ESTILOS DEL SOBRE --- */
+#envelope-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fondo);
+    z-index: 1000;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+.envelope {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    background: var(--oscuro);
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Solapa superior */
+.envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-top: 110px solid var(--cemento); /* Usando cemento aquí */
+    transform-origin: top;
+    transition: transform 0.6s ease;
+}
+
+/* Cuerpo del sobre */
+.envelope::after {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    width: 0;
+    height: 0;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 110px solid var(--oscuro);
+    bottom: 0;
+}
+
+.envelope .text-click {
+    position: absolute;
+    bottom: -50px;
+    width: 100%;
+    text-align: center;
+    color: var(--oscuro);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.envelope.open::before {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+/* --- ESTILOS DE LA INVITACIÓN --- */
+#invitation-main {
+    display: none;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.container {
+    max-width: 450px;
+    background: var(--blanco);
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px;
+    border: 8px solid var(--cemento); /* Borde elegante en cemento */
+}
+
+header {
+    background-color: var(--cemento);
+    padding: 40px 20px;
+    color: var(--blanco);
+}
+
+h1 { font-family: 'Dancing Script', cursive; font-size: 3.2rem; margin: 0; }
+
+.nombre-quinceañera { 
+font-family: 'Dancing Script', cursive; font-size: 3.2rem; margin: 0;     
+}
+
+.content { padding: 40px 20px; }
+
+.fecha {
+  font-family: 'Playfair Display', serif; /* O una similar que tengas cargada */
+  font-size: 1.6rem;
+  font-style: italic;
+  color: var(--oscuro);
+  border-left: 3px solid #8fa08e;
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.countdown {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    margin-top: 20px;
+}
+
+.time-box {
+    text-align: center;
+    background: #fdfdfd;
+    border: 1px solid #8fa08e;
+    padding: 5px;
+    min-width: 60px;
+    border-radius: 4px;
+}
+
+.time-box span {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #8fa08e;
+}
+
+.time-box p {
+    margin: 0;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #555;
+}
+/* .countdown { display: flex; justify-content: center; gap: 10px; margin: 25px 0; }
+
+.time-box {
+    background: var(--cemento);
+    color: var(--blanco);
+    padding: 10px;
+    border-radius: 10px;
+    min-width: 65px;
+} */
+
+.time-box span { display: block; font-size: 1.2rem; font-weight: bold; }
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 15px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn-cemento { background-color: var(--cemento); color: white; }
+.btn-oscuro { background-color: var(--oscuro); color: white; }
+.btn:hover { filter: brightness(1.1); }
+
+.info-card { border-top: 1px solid #eee; margin-top: 25px; padding-top: 15px; }
+
+footer { padding: 20px; font-size: 0.8rem; color: #888; }
+
+
+/* foto */
+
+.foto-quinceañera {
+    max-width: 300px; /* Ajusta el tamaño a tu gusto */
+    width: 100%;
+    height: auto;
+    border-radius: 50%; /* Esto la hará circular, muy usado en invitaciones */
+    margin: 20px 0;    /* Espacio arriba y abajo */
+    border: 3px solid #d4af37; /* Un borde dorado elegante */
+}
+
+.contenedor-foto {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* estilo boton de musica */
+
+.musica-container {
+    text-align: center;
+    margin: 30px 0;
+    font-family: 'Arial', sans-serif;
+}
+
+.musica-container p {
+    font-size: 0.9rem;
+    color: #888;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.btn-play {
+    background: linear-gradient(135deg, #d4af37, #f9f1c0); /* Degradado dorado */
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #5d4b1a;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    transition: all 0.3s ease;
+}
+
+.btn-play:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+}
+
+.btn-play .icono {
+    margin-right: 8px;
+}
+
+
+.pp {
+    font-family: 'Dancing Script', cursive; font-size: 1.2rem; margin: 0; 
+
+}
+
+.pp2 {font-family: 'Dancing Script', cursive; 
+  font-size: 1.6rem; 
+  margin: 0;
+  color: #8fa08e;
+}
+
+
+/* calendario */
+
+.calendario-contenedor {
+    font-family: 'Playfair Display', serif;
+    color: #333;
+    text-align: center;
+    max-width: 300px;
+    margin: 30px auto;
+}
+
+.mes-titulo {
+    font-size: 1.5rem;
+    color: #8fa08e;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.calendario-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    align-items: center;
+}
+
+.dia-nombre {
+    font-weight: bold;
+    color: #8fa08e;
+    font-size: 0.8rem;
+}
+
+.calendario-grid span {
+    font-size: 1rem;
+}
+
+/* Estilo especial para el día 18 */
+.dia-evento {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;  /* Un poco más ancho */
+    height: 40px; /* Un poco más alto */
+    margin: auto;
+}
+
+.corazon {
+    position: absolute;
+    /* Ajustamos el tamaño a 3.5rem para que sea un contenedor real */
+    font-size: 3.1rem; 
+    color: #8fa08e;
+    z-index: 1;
+    /* Centrado absoluto */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* Evita que el texto del corazón se corte */
+    line-height: 1;
+}
+
+.numero-evento {
+    position: relative;
+    z-index: 2;
+    color: #ffffff; /* Blanco para contrastar con el verde */
+    font-size: 1.1rem;
+    font-weight: bold;
+    /* Un pequeño ajuste hacia arriba para centrar visualmente con la forma del corazón */
+    margin-top: -2px; 
+    font-family: Arial, sans-serif; /* Fuente clara para el número */
+}

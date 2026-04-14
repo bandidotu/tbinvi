@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitación Especial - Mis 15</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="envelope-wrapper">
+        <div class="envelope" id="envelope" onclick="openEnvelope()">
+            <div class="text-click">TOCA PARA ABRIR</div>
+        </div>
+    </div>
+
+    <div id="invitation-main">
+        <div class="container">
+            <header>
+                <!-- <p>¡ESTÁS INVITADO A LOS!</p> -->
+                <h1>Mis XV Años</h1>
+                <div class="contenedor-foto">
+                <img src="img/corona.png" alt="Foto de Camila" class="foto-quinceañera">
+                </div>
+                <p class="nombre-quinceañera">Liliana</p>
+
+                <div class="musica-container">
+                <p>Escucha mi canción favorita</p>
+                <button class="btn-play" id="playBtn">
+                <span class="icono">▶</span> DALE PLAY
+                </button>
+                <audio id="miMusica" src="img/cancion.mp3"></audio>
+                </div>
+            </header>
+
+            <div class="content">
+                <p>A veces crecemos tan rápido que no nos damos cuenta de quiénes nos sostuvieron para no caer. Hoy me detengo, los miro a los ojos y les digo de todo corazón: mi felicidad de hoy es gracias a que ustedes forman parte de mi ayer y de mi mañana.</p>
+
+                <div class="info-card">
+                    <p>MI HISTORIA APENAS COMIENZA Y NO PODRÍA ESTAR MÁS ORGULLOSA DE MIS RAÍCES; TE ESPERO PARA QUE ME ACOMPAÑES EN ESTE DÍA TAN ESPECIAL JUNTO A<br>MIS PADRES:</p>
+                    <h1 class="pp" >Jose Diego Salamanca<br>Agustina Mendoza</h1>
+                    <p>Mi MADRINA</p>
+                    <h1 class="pp" >Silvia Mendoza Bautista</h1>
+                    <p>A FESTEJAR MIS</p>
+                    <h1 class="pp2" >XV AÑOS</h1>
+                </div>
+
+                <div class="info-card">
+                    <div class="fecha">Sábado, 18 de Julio</div>
+                <div class="countdown" id="timer">
+                    <div class="time-box"><span id="days">00</span>Días</div>
+                    <div class="time-box"><span id="hours">00</span>Hrs</div>
+                    <div class="time-box"><span id="mins">00</span>Min</div>
+                    <div class="time-box"><span id="secs">00</span>Seg</div>
+                </div>
+                </div>
+                <div class="info-card">
+                    <div class="calendario-contenedor">
+                    <h1 class="pp2" >El Gran Día</h1>
+                    <div class="mes-titulo">JULIO</div>
+                    <div class="calendario-grid">
+                        <div class="dia-nombre">D</div>
+                        <div class="dia-nombre">L</div>
+                        <div class="dia-nombre">M</div>
+                        <div class="dia-nombre">M</div>
+                        <div class="dia-nombre">J</div>
+                        <div class="dia-nombre">V</div>
+                        <div class="dia-nombre">S</div>
+                        
+                        <div></div><div></div><div></div>
+                        
+                        <span>1</span><span>2</span><span>3</span><span>4</span>
+                        <span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span>
+                        <span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span>
+                        <div class="dia-evento">
+                            <span class="corazon">❤</span>
+                            <span class="numero-evento">18</span>
+                        </div>
+                        <span>19</span><span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span>
+                        <span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span>
+                    </div>
+
+                    
+                </div>
+                    
+
+
+
+
+            </div>
+                
+
+                <div class="info-card">
+                    <h3>📍 Recepción</h3>
+                    <p>Salón de Eventos "La Arboleda"<br>Calle Principal #123</p>
+                    <a href="#" class="btn btn-cemento">Ver Ubicación</a>
+                </div>
+
+                <div class="info-card">
+                    <h3>💬 Confirmación</h3>
+                    <p>Es muy importante contar con tu presencia.</p>
+                    <a href="https://wa.me/521234567890" class="btn btn-oscuro">Confirmar Asistencia</a>
+                </div>
+            </div>
+
+            <footer>
+                Hecho con ❤️ para un día inolvidable
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
